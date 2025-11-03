@@ -1,0 +1,47 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0B0B0B;
+  font-family: "Roboto Slab", serif;
+  color: #F5F5F5;
+}
+
+.navigation {
+  color: #F5F5F5;
+}
+
+.navigation-link {
+  color: #F5F5F5;
+  font-size: 1.2 rem;
+}
+
+.main-container {
+  height: 85vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-image: url("img.jpg");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+
+.banner-text {
+    width: 50%;
+  text-align: right;
+}
+
+.banner-text h2 {
+  font-size: 1.5rem;
+  color: #C7BFB4;
+  margin-bottom: 0.5rem;
+}
+
+.m-heading {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #D4A373;
+  margin-bottom: 0.5rem;
+}
